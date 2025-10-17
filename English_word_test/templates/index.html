@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>英単語テスト ジェネレータ</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>英単語テスト ジェネレータ</h1>
+        <p>レベルを選んでください。</p>
+        <div class="levels">
+            {% for lv in levels %}
+            <a class="level-btn" href="/test?level={{ lv }}">Level {{ lv }}</a>
+            {% endfor %}
+        </div>
+        <p class="note">※ページをリロードすると毎回ランダムに問題が生成されます。</p>
+    </div>
+</body>
+
+</html>

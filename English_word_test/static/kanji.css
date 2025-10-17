@@ -1,0 +1,68 @@
+@page {
+    size: A4 landscape;
+    margin: 0;
+}
+
+
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.base {
+    display: flex;
+    flex-direction: row;
+    /* width: 100vw;
+    height: 100vh; */
+    width: 100%;
+    height: 100%;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    /* width: 100vw;
+    height: 100vh; */
+    width: 297mm;
+    height: 210mm;
+
+
+
+    /* writing-mode: vertical-rl; */
+}
+
+.question {
+    writing-mode: vertical-rl;
+    float: right;
+    /* text-orientation: upright; */
+
+
+}
+
+ol {
+    margin: 0;
+    padding: 0;
+
+}
+
+ol li {
+    list-style: none;
+    padding: 1em;
+
+
+}
+
+.ans_box {
+    position: absolute;
+    bottom: 10px;
+    color: red;
+}
+
+.yomi {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-weight: bold;
+    border-right: 2px solid black;
+}
